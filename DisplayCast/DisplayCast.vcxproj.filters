@@ -1,0 +1,45 @@
+﻿At line:5 char:63
++ ...     <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:9 char:35
++       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</Uniqu ...
++                                   ~
+You must provide a value expression following the '-' operator.
+At line:9 char:35
++       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</Uniqu ...
++                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token '89BD-4b04-88EB-625FBE52EBFB' in expression or statement.
+At line:9 char:63
++ ...     <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:13 char:63
++ ...     <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:17 char:63
++ ...     <UniqueIdentifier>{6574fa59-78fc-4101-8309-916283e7c698}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:20 char:63
++ ...     <UniqueIdentifier>{7e8e052b-16fb-483a-b622-eb08a34f8097}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:23 char:63
++ ...     <UniqueIdentifier>{6f86d385-535f-48be-9e29-2a2b6cd33f39}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:26 char:63
++ ...     <UniqueIdentifier>{fc15b1c2-2ddc-4d3e-8a53-60d09c9fe2d0}</UniqueI ...
++                                                                 ~
+The '<' operator is reserved for future use.
+At line:29 char:34
++       <UniqueIdentifier>{562e1810-42e8-4c8d-8037-e3673d1b4608}</Uniqu ...
++                                  ~
+The numeric constant 562e1810 is not valid.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordEx 
+   ception
+    + FullyQualifiedErrorId : RedirectionNotSupported
+ 
